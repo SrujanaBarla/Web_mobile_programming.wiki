@@ -11,15 +11,32 @@ Below are the tasks completed by me :
 I have used many tags here like paragraph tag,Header,footer,H1,H2,H3,em,div tags, span elements, two different types of lists, images, video with controls like pause and mute, hyperlinks.
 
 # Code snippets: 
-# Index File:
+# index.html:
+First, I have given the initial coding like defining header files, inline and block elemnts
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/1.png)
+
+Then , ihave 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/2.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/3.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/21.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/22.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/23.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/24.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/4.png)
+
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/5.png)
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/6.png)
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/7.png)
