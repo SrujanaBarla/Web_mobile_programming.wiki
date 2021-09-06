@@ -12,10 +12,10 @@ I have used many tags here like paragraph tag,Header,footer,H1,H2,H3,em,div tags
 
 # Code snippets: 
 # index.html:
-First, I have given the initial coding like defining header files, inline and block elemnts
+First, I have given the initial coding like defining header tags, inline and block elements
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/1.png)
 
-Then , ihave 
+Then , I have ordered list and unordered list and also style attribute , Used block and inline elemnts in the between whenever needed in it
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/2.png)
 
 
