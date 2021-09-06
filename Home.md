@@ -37,6 +37,10 @@ I have used Video tag to present the video:
 
 # Used CSS in the background to create the Grid Code:
 
+Used various CSS attributes and tags and specified the styling of grid.
+
+Below are the pictures for the Grid styling and the same output is specified below:
+
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/24.png)
 
 
@@ -65,8 +69,16 @@ I have used Video tag to present the video:
 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/20.png)
 
+# Output For Grid:
 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/25.png)
+
+
+# Google Page: 
+
+First I have created a html file for google page and written the code to show the recent tabs in the web page , google logo and few main elements which usually displayed in the web page of google:
+
+Below are the snapshots for the same google web page : 
 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/6.png)
 
@@ -80,6 +92,8 @@ I have used Video tag to present the video:
 
 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/11.png)
+
+# Output:
 
 
 ![](https://github.com/SrujanaBarla/Web_mobile_programming/blob/98f283678521350be338dc1a18cc25878c22acf2/ICP2/Documentation/26.png)
